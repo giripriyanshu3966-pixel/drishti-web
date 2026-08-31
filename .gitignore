@@ -1,0 +1,12 @@
+# Node
+server/node_modules/
+server/.env
+
+# Trained model files (large / user-specific — see models/currency-model/README.md)
+models/currency-model/model.json
+models/currency-model/*.bin
+models/currency-model/metadata.json
+
+# OS
+.DS_Store
+Thumbs.db
